@@ -1,0 +1,105 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "PNP Exchange Docs",
+  "colors": {
+    "primary": "#16A34A",
+    "light": "#07C983",
+    "dark": "#15803D"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "index",
+              "how-to-use"
+            ]
+          },
+          {
+            "group": "Protocol Architecture",
+            "pages": [
+              "why-we-build-this",
+              "core-features",
+              "bonding",
+              "quickstart",
+              "tokenomic",
+              "development"
+            ]
+          },
+          {
+            "group": "Market Types",
+            "pages": [
+              "youtube"
+            ]
+          },
+          {
+            "group": "Developer Resources",
+            "pages": [
+              "pnp-sdk",
+              "pnp-agent"
+            ]
+          }
+        ]
+      }
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Website",
+          "href": "https://www.pnp.exchange/",
+          "icon": "globe"
+        },
+        {
+          "anchor": "X",
+          "href": "https://x.com/predictandpump",
+          "icon": "x"
+        },
+        {
+          "anchor": "GitHub",
+          "href": "https://github.com/pnp-protocol",
+          "icon": "github"
+        }
+      ]
+    }
+  },
+  "logo": {
+    "light": "/logo/logo1.jpg",
+    "dark": "/logo/logo1.jpg",
+    "href": "https://pnp.exchange/"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "X",
+        "href": "https://x.com/predictandpump"
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/pnp-protocol"
+      }
+    ]
+  },
+  "contextual": {
+    "options": [
+     "copy",
+     "view",
+     "chatgpt",
+     "claude",
+     "perplexity",
+     "mcp",
+     "cursor",
+     "vscode"
+   ]
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/predictandpump",
+      "github": "https://github.com/pnp-protocol"
+    }
+  }
+}
